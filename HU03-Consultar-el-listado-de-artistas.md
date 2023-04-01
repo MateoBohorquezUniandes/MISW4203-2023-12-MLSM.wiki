@@ -1,0 +1,35 @@
+# Consultar el listado de artistas
+**_Como_** usuario visitante **_quiero_** quiero ver el listado de artistas **_para_** escoger los que más me interesan.
+
+
+## Criterios de aceptación
+* Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de musicos disponibles.
+* Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de bandas disponibles.
+* Dado que soy un visitante, cuando ingreso al listado de artistas, encuentro preseleccionado la opción de musicos.
+* Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de músicos, debo ver su nombre, foto, fecha de nacimiento y cantidad de premios.
+* Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de bandas, debo ver su nombre, foto, fecha de creación y cantidad de premios.
+
+
+
+
+## Tareas de la historia de usuario
+| Descripción de la tarea                                                                 | Asignado |
+|-----------------------------------------------------------------------------------------|----------|
+| Crear componente para listar artistas. | |
+| Adicionarlos botones para filtrar el tipo de artista que quiero ver (musico o banda). | |
+| Crear pruebas unitarias para la funcionalidad. | |
+| Crear la lógica para leer los listados . | |
+| Crear la lógica para el manejo de errores. | |
+
+
+## Definition of Done
+* El listado de musicos es visible en la sección de artistas.
+* El listado de bandas es visible en la sección de bandas.
+* Puedeo elegir entre ver artistas o bandas.
+* La funcionalidad tiene pruebas unitarias y éstas pasan.
+
+## _Mockup_
+
+## Puntos de historia de usuario: 
+
+## Revisión
