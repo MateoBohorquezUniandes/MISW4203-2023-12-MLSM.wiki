@@ -3,11 +3,12 @@
 
 
 ## Criterios de aceptación
-* Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de musicos disponibles.
+* Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de músicos disponibles.
 * Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de bandas disponibles.
 * Dado que soy un visitante, cuando ingreso al listado de artistas, encuentro preseleccionado la opción de musicos.
 * Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de músicos, debo ver su nombre, foto, fecha de nacimiento y cantidad de premios.
 * Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de bandas, debo ver su nombre, foto, fecha de creación y cantidad de premios.
+* Cuando ingreso al listado de artistas estos aparecen listados en el ordenados por la fecha en que fueron almacenados en base de datos.
 
 
 
@@ -18,7 +19,7 @@
 | Crear componente para listar artistas. | |
 | Adicionarlos botones para filtrar el tipo de artista que quiero ver (musico o banda). | |
 | Crear pruebas unitarias para la funcionalidad. | |
-| Crear la lógica para leer los listados . | |
+| Crear la lógica para ver los listados . | |
 | Crear la lógica para el manejo de errores. | |
 
 
