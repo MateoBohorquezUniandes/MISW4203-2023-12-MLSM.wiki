@@ -1,0 +1,1 @@
+_Como _coleccionista _quiero _agregar un álbum al listado.
