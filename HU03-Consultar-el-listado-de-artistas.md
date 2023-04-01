@@ -29,7 +29,7 @@
 * Puedeo elegir entre ver artistas o bandas.
 * La funcionalidad tiene pruebas unitarias y éstas pasan.
 
-## _Mockup_
+## _Wireframe_
 
 ## Puntos de historia de usuario: 
 
