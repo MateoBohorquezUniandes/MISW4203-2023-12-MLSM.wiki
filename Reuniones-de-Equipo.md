@@ -23,7 +23,9 @@ Definir acuerdos de trabajo y redactar el contrato de equipo para su entrega.
 * Discusión y redacción de los acuerdos del flujo de trabajo. 
 * Decisión sobre el trabajo a realizar antes de la siguiente reunión y durante Semana Santa. 
 * Exploración de herramientas para realizar mockups. 
-* Cierre. 
+* Cierre.
+### Conclusión de la reunión
+Se finalizó la redacción del contrato de equipo y Santiago Cortés Fernández realizó la entrega en Coursera.
 
 # Reuniones Sprint 1
 
