@@ -39,7 +39,8 @@ Slack Huddle
 * Melissa Isabel Castro Sarmiento 
 * Santiago Cortés Fernández 
 * Lara Simonetti
-
+### Objetivo de la reunión
+Confirmar el avance de la semana y realizar la entrega en Coursera.
 # Reuniones Sprint 1
 
 # Reuniones Sprint 2
