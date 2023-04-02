@@ -1,5 +1,7 @@
 * Inception
   * [Product Backlog](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Product-Backlog)
+    * [HU01](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU01)
+    * [HU02](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU02)
     * [HU03](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU03-Consultar-el-listado-de-artistas)
     * [HU04](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU04-Consultar-la-informaci%C3%B3n-detallada-de-un-artista)
     * [HU05](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU05)
