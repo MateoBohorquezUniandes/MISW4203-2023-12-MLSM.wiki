@@ -11,5 +11,8 @@
     * [HU07](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU07)
     * [HU08](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU08)
 * Sprint 1
+  * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
 * Sprint 2
+  * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
 * Sprint 3
+  * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
