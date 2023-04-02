@@ -28,3 +28,12 @@
 ## Puntos de historia de usuario: 
 
 ## Revisión
+| Criterio      | Comentario       | Realizado por | Corregido |
+|---------------|------------------|---------------|-----------|
+| Completo      | Hacen falta los mockups para completar la historia | Santiago |
+| Consistente   | La historia es consistente | Santiago |
+| Negociable    | La historia es negociable | Santiago |
+| Valiosa       | La historia es valiosa | Santiago |
+| Estimable     | Es necesario revisar los criterios de las listas para poder estimar la historia | Santiago |
+| Pequeña       | Las listas de álbumes y premios hacen que la historia sea completa y dependiente de otras | Santiago |
+| Comprobable   | La historia es comprobable | Santiago |
