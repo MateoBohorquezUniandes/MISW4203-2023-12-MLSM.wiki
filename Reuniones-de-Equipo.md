@@ -27,6 +27,19 @@ Definir acuerdos de trabajo y redactar el contrato de equipo para su entrega.
 ### Conclusión de la reunión
 Se finalizó la redacción del contrato de equipo y Santiago Cortés Fernández realizó la entrega en Coursera.
 
+## Segunda reunión
+### Fecha, hora, y lugar de la reunión 
+Domingo, 2 de abril, 2023
+<br>
+6:00 pm – 6:45 pm hora Colombia / 4:00 pm – 4:45 pm hora del Pacífico
+<br>
+Slack Huddle
+### Asistentes
+* Iván Mateo Bohórquez Pérez 
+* Melissa Isabel Castro Sarmiento 
+* Santiago Cortés Fernández 
+* Lara Simonetti
+
 # Reuniones Sprint 1
 
 # Reuniones Sprint 2
