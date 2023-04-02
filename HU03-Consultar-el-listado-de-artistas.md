@@ -5,12 +5,10 @@
 ## Criterios de aceptación
 * Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de músicos disponibles.
 * Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de bandas disponibles.
-* Dado que soy un visitante, cuando ingreso al listado de artistas, encuentro preseleccionado la opción de musicos.
+* Dado que soy un visitante, cuando ingreso al listado de artistas, encuentro preseleccionada la opción de musicos.
 * Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de músicos, debo ver su nombre, foto, fecha de nacimiento y cantidad de premios.
 * Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de bandas, debo ver su nombre, foto, fecha de creación y cantidad de premios.
 * Cuando ingreso al listado de artistas estos aparecen listados en el ordenados por la fecha en que fueron almacenados en base de datos.
-
-
 
 
 ## Tareas de la historia de usuario
@@ -19,7 +17,7 @@
 | Crear componente para listar artistas. | |
 | Adicionarlos botones para filtrar el tipo de artista que quiero ver (musico o banda). | |
 | Crear pruebas unitarias para la funcionalidad. | |
-| Crear la lógica para ver los listados . | |
+| Crear la lógica para ver los listados. | |
 | Crear la lógica para el manejo de errores. | |
 
 
@@ -34,3 +32,12 @@
 ## Puntos de historia de usuario: 
 
 ## Revisión
+| Criterio      | Comentario       | Realizado por |
+|---------------|------------------|---------------|
+| Completo      | La historia no es completa, falta agregar una tarea para crear la lógica de filtrar por tipo de artista. | Lara Simonetti           |
+| Consistente   | La historia es consistente. | Lara Simonetti       |
+| Negociable    | La historia es negociable. | Lara Simonetti           |
+| Valiosa       | La historia es valiosa. | Lara Simonetti            |
+| Estimable     | La historia es estimable.  | Lara Simonetti            |
+| Pequeña       | La historia tiene un tamaño apropiado para su desarrollo  | Lara Simonetti            |
+| Comprobable   | La historia es comprobable.  | Lara Simonetti             |
