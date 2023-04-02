@@ -1,7 +1,30 @@
-## Reuniones Inception
+# Reuniones Inception
+## Primera reunión
+### Fecha, hora, y lugar de la reunión 
+Jueves, 30 de marzo, 2023 
+9:00 pm – 10:45 pm hora Colombia / 7:00 pm – 8:45 pm hora del Pacífico 
+Slack Huddle
+### Asistentes
+* Iván Mateo Bohórquez Pérez 
+* Melissa Isabel Castro Sarmiento 
+* Santiago Cortés Fernández 
+* Lara Simonetti
+### Objetivo de la reunión
+Definir acuerdos de trabajo y redactar el contrato de equipo para su entrega. 
+### Agenda
+* Introducciones. 
+* Organización de la estructura del contrato de equipo. 
+* Discusión sobre el proyecto del curso. 
+* Discusión y redacción de los acuerdos de trabajo. 
+* Acuerdos sobre los horarios y medios de reunión. 
+* Discusión y redacción de los acuerdos de la metodología de trabajo. 
+* Discusión y redacción de los acuerdos del flujo de trabajo. 
+* Decisión sobre el trabajo a realizar antes de la siguiente reunión y durante Semana Santa. 
+* Exploración de herramientas para realizar mockups. 
+* Cierre. 
 
-## Reuniones Sprint 1
+# Reuniones Sprint 1
 
-## Reuniones Sprint 2
+# Reuniones Sprint 2
 
-## Reuniones Sprint 3
+# Reuniones Sprint 3
