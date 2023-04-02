@@ -1,5 +1,6 @@
 * Inception
   * [Contrato de equipo](Contrato-de-Equipo)
+  * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
   * [Product Backlog](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Product-Backlog)
     * [HU01](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU01)
     * [HU02](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU02)
