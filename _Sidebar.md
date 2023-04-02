@@ -2,6 +2,7 @@
   * [Product Backlog](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Product-Backlog)
     * [HU03](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU03-Consultar-el-listado-de-artistas)
     * [HU04](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU04-Consultar-la-informaci%C3%B3n-detallada-de-un-artista)
+    * [HU05](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU05)
     * [HU07](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU07)
     * [HU08](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU08)
 * Sprint 1
