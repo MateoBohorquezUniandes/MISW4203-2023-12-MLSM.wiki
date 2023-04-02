@@ -1,8 +1,10 @@
 # Reuniones Inception
 ## Primera reunión
 ### Fecha, hora, y lugar de la reunión 
-Jueves, 30 de marzo, 2023 
-9:00 pm – 10:45 pm hora Colombia / 7:00 pm – 8:45 pm hora del Pacífico 
+Jueves, 30 de marzo, 2023
+<br>
+9:00 pm – 10:45 pm hora Colombia / 7:00 pm – 8:45 pm hora del Pacífico
+<br>
 Slack Huddle
 ### Asistentes
 * Iván Mateo Bohórquez Pérez 
