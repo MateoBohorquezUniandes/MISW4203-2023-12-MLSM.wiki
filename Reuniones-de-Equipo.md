@@ -61,6 +61,7 @@ Aclarar los ítems a terminar para la entrega del Inception
 * Selección de la herramienta para crear mock-ups.
   * Marvel, con colores estándares.
 * Identificación de los ítems faltantes según la rúbrica.
+* Discusión sobre el flujo de navegación.
 * 
 * Cierre.
 ### Conclusión de la reunión
