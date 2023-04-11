@@ -55,7 +55,16 @@ Slack Huddle
 * Santiago Cortés Fernández 
 * Lara Simonetti
 ### Objetivo de la reunión
-
+Aclarar los ítems a terminar para la entrega del Inception
+### Agenda
+* Arribo.
+* Selección de la herramienta para crear mock-ups.
+  * Marvel, con colores estándares.
+* Identificación de los ítems faltantes según la rúbrica.
+* 
+* Cierre.
+### Conclusión de la reunión
+.
 
 # Reuniones Sprint 1
 
