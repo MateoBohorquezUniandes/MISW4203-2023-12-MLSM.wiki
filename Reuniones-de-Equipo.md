@@ -60,12 +60,16 @@ Aclarar los ítems a terminar para la entrega del Inception
 * Arribo.
 * Selección de la herramienta para crear mock-ups.
   * Marvel, con colores estándares.
+  * Invitación del grupo al proyecto colaborativo.
 * Identificación de los ítems faltantes según la rúbrica.
 * Discusión sobre el flujo de navegación.
-* 
+* Confirmación de material design como lenguaje visual.
+  * Selección del bottom navigation menu.
+* Selección del idioma de la aplicación.
+  * Se selecciona inglés para seguir el modelo del back-end.
 * Cierre.
 ### Conclusión de la reunión
-.
+Se decide que Santiago Cortés Fernández dará inicio al mock-up el martes a la tarde. El grupo va a apuntar a terminar los mock-ups para el jueves. El jueves se llevará a cabo la reunión de estimación.
 
 # Reuniones Sprint 1
 
