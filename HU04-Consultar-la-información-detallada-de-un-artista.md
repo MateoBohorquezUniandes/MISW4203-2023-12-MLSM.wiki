@@ -3,11 +3,11 @@
 
 
 ## Criterios de aceptación
-* Se debe visualizar en la parte superior el nombre del artista, la foto, la descripción.
-* Se debe visualizar el subtitulo "Albumes"
-* Debajo del subtitulo Albumes, se debe visualizar el listado de albumes del artista.
-* Se debe visualizar el subtitulo "Premios"
-* Debajo del subtitulo Premios, se debe visualizar el listado de premios del artista.
+* Se debe visualizar en la parte superior el botón de volver al listado. 
+* Se debe visualizar en la parte superior la foto.
+* Debajo de la foto se debe visualizar el nombre del artista y la descripción.
+* Se debe visualizar la cantidad de albumes del artista.
+* Se debe visualizar la cantidad de premios del artista.
 
 
 
