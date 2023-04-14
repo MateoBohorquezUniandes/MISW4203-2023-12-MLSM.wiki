@@ -6,8 +6,8 @@
 * Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de músicos disponibles.
 * Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de bandas disponibles.
 * Dado que soy un visitante, cuando ingreso al listado de artistas, encuentro preseleccionada la opción de musicos.
-* Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de músicos, debo ver su nombre, foto, fecha de nacimiento y cantidad de premios.
-* Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de bandas, debo ver su nombre, foto, fecha de creación y cantidad de premios.
+* Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de músicos, debo ver su nombre y fecha de nacimiento.
+* Dado que soy un visitante, cuando ingreso al listado de artistas y he seleccionado ver el listado de bandas, debo ver su nombre yfecha de creación.
 * Cuando ingreso al listado de artistas estos aparecen listados en el ordenados por la fecha en que fueron almacenados en base de datos.
 
 
