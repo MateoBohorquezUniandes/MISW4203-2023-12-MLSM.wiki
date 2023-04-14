@@ -29,7 +29,13 @@
 
 ## _Wireframe_
 
-## Puntos de historia de usuario: 
+![image](https://user-images.githubusercontent.com/111300300/231939486-86af6abf-8fe4-4480-8ac4-3b7ef45334f8.png)
+
+
+![image](https://user-images.githubusercontent.com/111300300/231939393-1fe7ad71-19f7-448e-98f6-9e8c44df39c1.png)
+
+
+## Puntos de historia de usuario: 8
 
 ## Revisión
 | Criterio      | Comentario       | Realizado por |
