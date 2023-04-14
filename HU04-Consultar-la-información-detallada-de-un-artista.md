@@ -24,6 +24,7 @@
 * La funcionalidad tiene pruebas unitarias y éstas pasan.
 
 ## _Wireframe_
+![image](https://user-images.githubusercontent.com/111300300/231940466-394df554-da53-4618-a37e-5a27b3633463.png)
 
 ## Puntos de historia de usuario: 
 
