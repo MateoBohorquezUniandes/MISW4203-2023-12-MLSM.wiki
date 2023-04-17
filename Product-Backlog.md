@@ -11,3 +11,6 @@
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Mateo | Lara |
 | [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado | Lara | Melissa |
 | [HU08](HU08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Lara |Melissa |
+
+## Mock-up Navegable
+[Link al mock-up navegable](https://marvelapp.com/prototype/jc46c4h)
