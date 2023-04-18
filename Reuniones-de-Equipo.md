@@ -89,6 +89,7 @@ Slack Huddle
 * Arribo.
 * Planeación de las reuniones de la semana.
 * Planeación inicial de los milestones del grupo en esta iteración.
+  * El código base se va a agregar al repositorio esta semana. Santiago va a hacer la mayoría de su desarrollo esta semana, y los demás miembros la semana entrante.
 * **Decisión:** agregar estrategia de pruebas para cada HU en la wiki (el que desarrolla la HU es responsable de definir esta estrategia).
 * **Decisión:** La retrospectiva se va a llevar a cabo en la reunión del jueves.
   * Se va a definir luego una página base para las estrategias que tenga un vínculo a cada HU y una descripción a grandes rasgos de la estrategia de pruebas.
