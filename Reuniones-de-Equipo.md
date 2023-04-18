@@ -87,6 +87,10 @@ Slack Huddle
 
 ### Agenda
 * Arribo.
+* Planeación de las reuniones de la semana.
+* Planeación inicial de los milestones del grupo en esta iteración.
+* **Decisión:** agregar estrategia de pruebas para cada HU en la wiki (el que desarrolla la HU es responsable de definir esta estrategia).
+  * Se va a definir luego una página base para las estrategias que tenga un vínculo a cada HU y una descripción a grandes rasgos de la estrategia de pruebas.
 * Cierre.
 ### Conclusión de la reunión
 
