@@ -90,10 +90,12 @@ Slack Huddle
 * Planeación de las reuniones de la semana.
 * Planeación inicial de los milestones del grupo en esta iteración.
 * **Decisión:** agregar estrategia de pruebas para cada HU en la wiki (el que desarrolla la HU es responsable de definir esta estrategia).
+* **Decisión:** La retrospectiva se va a llevar a cabo en la reunión del jueves.
   * Se va a definir luego una página base para las estrategias que tenga un vínculo a cada HU y una descripción a grandes rasgos de la estrategia de pruebas.
+* Se realiza la ceremonia de planeación.
 * Cierre.
 ### Conclusión de la reunión
-
+Cada miembro del grupo va a actualizar sus historias de usuario con la estimación resultante de la ceremonia de planeación.
 
 # Reuniones Sprint 1
 
