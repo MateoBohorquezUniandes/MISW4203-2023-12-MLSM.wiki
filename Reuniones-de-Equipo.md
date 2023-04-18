@@ -71,6 +71,26 @@ Aclarar los ítems a terminar para la entrega del Inception
 ### Conclusión de la reunión
 Se decide que Santiago Cortés Fernández dará inicio al mock-up el martes a la tarde. El grupo va a apuntar a terminar los mock-ups para el jueves. El jueves se llevará a cabo la reunión de estimación.
 
+## Cuarta reunión
+### Fecha, hora, y lugar de la reunión 
+Lunes, 17 de abril, 2023
+<br>
+9:00 pm – 10:45 pm hora Colombia / 7:00 pm – 8:45 pm hora del Pacífico
+<br>
+Slack Huddle
+### Asistentes
+* Iván Mateo Bohórquez Pérez 
+* Melissa Isabel Castro Sarmiento 
+* Santiago Cortés Fernández 
+* Lara Simonetti
+### Objetivo de la reunión
+
+### Agenda
+* Arribo.
+* Cierre.
+### Conclusión de la reunión
+
+
 # Reuniones Sprint 1
 
 # Reuniones Sprint 2
