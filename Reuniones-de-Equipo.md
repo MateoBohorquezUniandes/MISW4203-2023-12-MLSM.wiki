@@ -71,6 +71,8 @@ Aclarar los ítems a terminar para la entrega del Inception
 ### Conclusión de la reunión
 Se decide que Santiago Cortés Fernández dará inicio al mock-up el martes a la tarde. El grupo va a apuntar a terminar los mock-ups para el jueves. El jueves se llevará a cabo la reunión de estimación.
 
+# Reuniones Sprint 1
+
 ## Reunión W3
 ### Fecha, hora, y lugar de la reunión 
 Lunes, 17 de abril, 2023
@@ -97,8 +99,6 @@ Finalizar planes de avance para la semana y realizar la planeación del primer s
 * Cierre.
 ### Conclusión de la reunión
 Cada miembro del grupo va a actualizar sus historias de usuario con la estimación resultante de la ceremonia de planeación luego de la reunión.
-
-# Reuniones Sprint 1
 
 # Reuniones Sprint 2
 
