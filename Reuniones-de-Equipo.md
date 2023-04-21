@@ -1,5 +1,5 @@
 # Reuniones Inception
-## Primera reunión
+## Reunión W1
 ### Fecha, hora, y lugar de la reunión 
 Jueves, 30 de marzo, 2023
 <br>
@@ -27,7 +27,7 @@ Definir acuerdos de trabajo y redactar el contrato de equipo para su entrega.
 ### Conclusión de la reunión
 Se finalizó la redacción del contrato de equipo y Santiago Cortés Fernández realizó la entrega en Coursera.
 
-## Segunda reunión
+## Reunión 2 W1
 ### Fecha, hora, y lugar de la reunión 
 Domingo, 2 de abril, 2023
 <br>
@@ -42,7 +42,7 @@ Slack Huddle
 ### Objetivo de la reunión
 Confirmar el avance de la semana y realizar la entrega en Coursera.
 
-## Tercera reunión
+## Reunión W2
 ### Fecha, hora, y lugar de la reunión 
 Lunes, 10 de abril, 2023
 <br>
@@ -71,7 +71,7 @@ Aclarar los ítems a terminar para la entrega del Inception
 ### Conclusión de la reunión
 Se decide que Santiago Cortés Fernández dará inicio al mock-up el martes a la tarde. El grupo va a apuntar a terminar los mock-ups para el jueves. El jueves se llevará a cabo la reunión de estimación.
 
-## Cuarta reunión
+## Reunión W3
 ### Fecha, hora, y lugar de la reunión 
 Lunes, 17 de abril, 2023
 <br>
@@ -84,7 +84,7 @@ Slack Huddle
 * Santiago Cortés Fernández 
 * Lara Simonetti
 ### Objetivo de la reunión
-
+Finalizar planes de avance para la semana y realizar la planeación del primer sprint.
 ### Agenda
 * Arribo.
 * Planeación de las reuniones de la semana.
