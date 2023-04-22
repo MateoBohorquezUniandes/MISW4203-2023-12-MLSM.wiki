@@ -10,6 +10,7 @@
     * [HU06](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU06)
     * [HU07](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU07)
     * [HU08](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU08)
+* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/l_simonetti_uniandes_edu_co/EcKFhv66hrRBqMVP4u3pKf8BdUqv3yitHYbPscGhifHi2A?e=UdmPwb)
 * Sprint 1
   * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
 * Sprint 2
