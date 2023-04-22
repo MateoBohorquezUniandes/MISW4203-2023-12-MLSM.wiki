@@ -101,7 +101,7 @@ Finalizar planes de avance para la semana y realizar la planeación del primer s
 Cada miembro del grupo va a actualizar sus historias de usuario con la estimación resultante de la ceremonia de planeación luego de la reunión.
 
 ## Retrospectiva
-
+![Quick Retrospective](https://user-images.githubusercontent.com/111428291/233760254-8ee07627-4042-4086-8b3a-29c7a58dff86.jpg)
 
 # Reuniones Sprint 2
 
