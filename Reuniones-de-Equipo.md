@@ -100,6 +100,9 @@ Finalizar planes de avance para la semana y realizar la planeación del primer s
 ### Conclusión de la reunión
 Cada miembro del grupo va a actualizar sus historias de usuario con la estimación resultante de la ceremonia de planeación luego de la reunión.
 
+## Retrospectiva
+
+
 # Reuniones Sprint 2
 
 # Reuniones Sprint 3
