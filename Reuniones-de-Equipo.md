@@ -101,6 +101,12 @@ Finalizar planes de avance para la semana y realizar la planeación del primer s
 Cada miembro del grupo va a actualizar sus historias de usuario con la estimación resultante de la ceremonia de planeación luego de la reunión.
 
 ## Retrospectiva
+### Fecha, hora, y lugar de la reunión 
+Jueves, 21 de abril, 2023
+<br>
+9:00 pm – 10:30 pm hora Colombia / 7:00 pm – 8:30 pm hora del Pacífico
+<br>
+Slack Huddle & Miro
 ![Quick Retrospective](https://user-images.githubusercontent.com/111428291/233760254-8ee07627-4042-4086-8b3a-29c7a58dff86.jpg)
 
 # Reuniones Sprint 2
