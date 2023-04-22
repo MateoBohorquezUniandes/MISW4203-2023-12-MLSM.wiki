@@ -109,6 +109,7 @@ Slack Huddle & Miro
 ### Imagen de la retrospectiva
 ![Quick Retrospective](https://user-images.githubusercontent.com/111428291/233760254-8ee07627-4042-4086-8b3a-29c7a58dff86.jpg)
 ### Agenda
+* Conversación sobre la coevaluación.
 * Se realiza la retrospectiva en Miro individualmente.
 * Discusión y selección de pasos a seguir.
 * Se realiza la ceremonia de planeación.
