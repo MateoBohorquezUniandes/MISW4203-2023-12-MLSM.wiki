@@ -86,7 +86,7 @@ Slack Huddle
 * Santiago Cortés Fernández 
 * Lara Simonetti
 ### Objetivo de la reunión
-Finalizar planes de avance para la semana y realizar la planeación del primer sprint.
+Realizar planes de avance para la semana.
 ### Agenda
 * Arribo.
 * Planeación de las reuniones de la semana.
@@ -94,13 +94,12 @@ Finalizar planes de avance para la semana y realizar la planeación del primer s
   * El código base se va a agregar al repositorio esta semana. Santiago va a hacer la mayoría de su desarrollo esta semana, y los demás miembros la semana entrante.
 * **Decisión:** agregar estrategia de pruebas para cada HU en la wiki (el que desarrolla la HU es responsable de definir esta estrategia).
   * Se va a definir luego una página base para las estrategias que tenga un vínculo a cada HU y una descripción a grandes rasgos de la estrategia de pruebas.
-* **Decisión:** La retrospectiva se va a llevar a cabo en la reunión del jueves.
-* Se realiza la ceremonia de planeación.
+* **Decisión:** La retrospectiva se va a llevar a cabo en la reunión del viernes.
 * Cierre.
 ### Conclusión de la reunión
-Cada miembro del grupo va a actualizar sus historias de usuario con la estimación resultante de la ceremonia de planeación luego de la reunión.
+Cada miembro del grupo va a llenar la coevaluación para la retrospectiva.
 
-## Retrospectiva
+## Retrospectiva y planeación
 ### Fecha, hora, y lugar de la reunión 
 Jueves, 21 de abril, 2023
 <br>
@@ -108,6 +107,12 @@ Jueves, 21 de abril, 2023
 <br>
 Slack Huddle & Miro
 ![Quick Retrospective](https://user-images.githubusercontent.com/111428291/233760254-8ee07627-4042-4086-8b3a-29c7a58dff86.jpg)
+### Agenda
+* Se realiza la retrospectiva en Miro individualmente.
+* Discusión y selección de pasos a seguir.
+* Se realiza la ceremonia de planeación.
+### Conclusión de la reunión
+Cada miembro del grupo va a actualizar sus issues en GitHub con la estimación resultante de la ceremonia de planeación luego de la reunión.
 
 # Reuniones Sprint 2
 
