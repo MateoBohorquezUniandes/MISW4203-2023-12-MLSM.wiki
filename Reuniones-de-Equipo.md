@@ -106,6 +106,7 @@ Jueves, 21 de abril, 2023
 9:00 pm – 10:30 pm hora Colombia / 7:00 pm – 8:30 pm hora del Pacífico
 <br>
 Slack Huddle & Miro
+### Imagen de la retrospectiva
 ![Quick Retrospective](https://user-images.githubusercontent.com/111428291/233760254-8ee07627-4042-4086-8b3a-29c7a58dff86.jpg)
 ### Agenda
 * Se realiza la retrospectiva en Miro individualmente.
