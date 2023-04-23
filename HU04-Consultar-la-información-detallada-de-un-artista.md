@@ -1,6 +1,11 @@
 # Consultar la información detallada de un artista
 **_Como_** usuario visitante **_quiero_** ver el detalle de un artista **_para_** ampliar la información sobre él.
 
+## Puntos de historia de usuario: 
+
+| Estimación de Puntos | 
+| --------------------- |
+|  5 |
 
 ## Criterios de aceptación
 * Se debe visualizar en la parte superior el botón de volver al listado. 
@@ -8,7 +13,6 @@
 * Debajo de la foto se debe visualizar el nombre del artista y la descripción.
 * Se debe visualizar la cantidad de albumes del artista.
 * Se debe visualizar la cantidad de premios del artista.
-
 
 
 ## Tareas de la historia de usuario
@@ -26,7 +30,6 @@
 ## _Wireframe_
 ![image](https://user-images.githubusercontent.com/111300300/231940466-394df554-da53-4618-a37e-5a27b3633463.png)
 
-## Puntos de historia de usuario: 
 
 ## Revisión
 | Criterio      | Comentario       | Realizado por | Corregido |
