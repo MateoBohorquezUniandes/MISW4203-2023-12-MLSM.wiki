@@ -55,6 +55,15 @@ Las técnicas de pruebas a emplear son:
 * __Pruebas de caja negra:__ estas pruebas evaluarán los outputs del sistema. Se llevarán a cabo mediante herramientas para realizar pruebas automatizadas sobre la interfaz con Espresso.
 
 
+### Tabla TNT
+
+| Nivel | Tipo | Técnica | Objetivos | 
+| ----- | ---- | ------- | --------- |
+| Unidad | Funcionales, Caja Blanca | Análisis estático del código | #2, #3 |
+| Unidad | Funcionales, Caja Blanca (Positivas y Negativas) | Pruebas Unitarias | #1, #2 |
+| Sistema | Funcionales, Caja Negra  (Positivas y Negativas) | E2E Automatizadas | #1, #2 |
+| Sistema | Funcionales, Caja Negra  (Positivas y Negativas) | Pruebas Manuales | #1, #2 |
+
 ### Ambiente de pruebas
 __Dispositivo:__ Pixel 6 en Android Studio <br/>
 __Versiones de Android:__ Lollipop 5.1, Oreo 8.0, Tiramisu 13.0
