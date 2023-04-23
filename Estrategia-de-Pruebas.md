@@ -10,7 +10,7 @@ __Descripción:__ Vinilos es una aplicación móvil para la gestión de artistas
 
 las funcionalidades a probar son: <br/>
 * __Sprint 1:__
-    * HU01: Consultas catálogo de álbumes
+    * [HU01: Consultas catálogo de álbumes](HU01)
     * HU03: Consultar el listado de artistas
     * HU05: Consultar listado de coleccionistas
     * HU06: Crear un álbum
