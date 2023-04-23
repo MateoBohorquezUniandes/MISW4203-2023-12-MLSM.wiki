@@ -1,6 +1,11 @@
 # Consultar el listado de artistas
 **_Como_** usuario visitante **_quiero_** quiero ver el listado de artistas **_para_** escoger los que más me interesan.
 
+## Puntos de historia de usuario: 
+
+| Estimación de Puntos | 
+| --------------------- |
+|  8 |
 
 ## Tareas de la historia de usuario
 | Descripción de la tarea                                                                 | Asignado |
@@ -34,7 +39,6 @@
 ![image](https://user-images.githubusercontent.com/111300300/231939393-1fe7ad71-19f7-448e-98f6-9e8c44df39c1.png)
 
 
-## Puntos de historia de usuario: 8
 
 ## Revisión
 | Criterio      | Comentario       | Realizado por |
