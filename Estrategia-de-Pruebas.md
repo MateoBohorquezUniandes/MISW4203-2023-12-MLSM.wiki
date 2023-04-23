@@ -11,9 +11,9 @@ __Descripción:__ Vinilos es una aplicación móvil para la gestión de artistas
 las funcionalidades a probar son: <br/>
 * __Sprint 1:__
     * [HU01: Consultas catálogo de álbumes](HU01)
-    * HU03: Consultar el listado de artistas
-    * HU05: Consultar listado de coleccionistas
-    * HU06: Crear un álbum
+    * [HU03: Consultar el listado de artistas](HU03)
+    * [HU05: Consultar listado de coleccionistas](HU05)
+    * [HU06: Crear un álbum](HU06)
 
 **Importante**: Las historias de usuario contienen los escenarios de prueba para cada historia de usuario.
 
@@ -22,10 +22,12 @@ las funcionalidades a probar son: <br/>
 ## Contexto de la estrategia de pruebas
 
 ### Objetivos
-Definir las actividades que se llevarán a cabo por el equipo de desarrollo para implementar pruebas a la aplicación Vinilos durante su desarrollo.
+1. Ejecutar los flujos principales funcionalidades de la aplicación correspondientes al Sprint
+2. Detectar defectos/bugs introducidos durante la implementación de las funcionalidades
+3. Garantizar el uso de buenas prácticas y estándares para el desarrollo de código
 
 ### Duración
-La estrategia de pruebas se implementará continuamente durante el desarrollo mediante el uso de pruebas unitarias y pruebas automatizadas sobre la interfaz gráfica. El desarrollo consiste de tres Sprints de 2 semanas cada uno.
+La estrategia de pruebas se implementará de manera continua para cada uno de los Sprints establecidos (3 Sprints, duración de 2 semanas por Sprint). Las fechas definidas para cada iteración/Sprint se encuentran registradas en los [_Milestones_ del repositorio](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/milestones).
 
 ### Presupuesto de pruebas
 
