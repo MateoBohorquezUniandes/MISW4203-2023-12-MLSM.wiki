@@ -1,41 +1,59 @@
 # Estrategia de Pruebas
+
 ## Aplicación bajo pruebas
+
 __Nombre de la aplicación:__ Vinilos <br/>
 __Versión:__ 1.0.0 <br/>
 __Descripción:__ Vinilos es una aplicación móvil para la gestión de artistas, álbumes, y coleccionistas discográficos. Actualmente ya existe una versión web del sistema, sin embargo, la versión que se planea probar es una migración de esta aplicación web a Android.
+
 ### Funcionalidades a probar
+
 las funcionalidades a probar son: <br/>
-__Sprint 1:__
-* HU01: Consultas catálogo de álbumes
-* HU03: Consultar el listado de artistas
-* HU05: Consultar listado de coleccionistas
-* HU06: Crear un álbum
-Las historias de usuario contienen los escenarios de prueba para cada historia de usuario.
+* __Sprint 1:__
+    * HU01: Consultas catálogo de álbumes
+    * HU03: Consultar el listado de artistas
+    * HU05: Consultar listado de coleccionistas
+    * HU06: Crear un álbum
+
+**Importante**: Las historias de usuario contienen los escenarios de prueba para cada historia de usuario.
+
+
+
 ## Contexto de la estrategia de pruebas
+
 ### Objetivos
 Definir las actividades que se llevarán a cabo por el equipo de desarrollo para implementar pruebas a la aplicación Vinilos durante su desarrollo.
+
 ### Duración
 La estrategia de pruebas se implementará continuamente durante el desarrollo mediante el uso de pruebas unitarias y pruebas automatizadas sobre la interfaz gráfica. El desarrollo consiste de tres Sprints de 2 semanas cada uno.
+
 ### Presupuesto de pruebas
+
 #### Recursos humanos
 Cuatro ingenieros de software senior con 4 horas por semana por persona destinadas a pruebas.
+
 #### Recursos computacionales
 Cuatro computadoras (3 con sistema operativo Windows, 1 con Mac) con 8 GBs de RAM. 
+
 ### Técnicas, tipos, y niveles de pruebas
 #### Niveles de pruebas
 Los niveles de pruebas a realizar son:
 * __Pruebas de componente:__ en este nivel se probarán los componentes más pequeños de la aplicación.
 * __Pruebas de integración:__ estas pruebas confirmarán el correcto funcionamiento de la relación entre los componentes (actividades y fragmentos) de la aplicación.
 * __Pruebas de sistema (end-to-end):__ estas pruebas verificarán el funcionamiento de la aplicación en escenarios de uso reales.
+
 #### Tipos de pruebas
 Las pruebas que se llevarán a cabo son:
 * __Pruebas funcionales:__  estas pruebas serán el enfoque de la estrategia de pruebas con el fin de validar que el sistema hace lo que tiene que hacer funcionalmente.
 * __Pruebas no funcionales:__ para propósitos de este proyecto se decidió realizar pruebas de portabilidad para validar que el sistema trabaja correctamente con diferentes versiones del sistema operativo Android.
+
 #### Técnicas de pruebas
 Las técnicas de pruebas a emplear son: 
 * __Pruebas de caja blanca:__ estas pruebas validarán la estructura interna, el diseño, y los estados internos de la aplicación. Se llevarán a cabo mediante pruebas unitarias que se ejecutarán con varias versiones del sistema Android para validar la portabilidad de la aplicación.
 * __Pruebas de caja negra:__ estas pruebas evaluarán los outputs del sistema. Se llevarán a cabo mediante herramientas para realizar pruebas automatizadas sobre la interfaz con Espresso.
-#### Ambiente de pruebas
+
+
+### Ambiente de pruebas
 __Dispositivo:__ Pixel 6 en Android Studio <br/>
 __Versiones de Android:__ Lollipop 5.1, Oreo 8.0, Tiramisu 13.0
  
