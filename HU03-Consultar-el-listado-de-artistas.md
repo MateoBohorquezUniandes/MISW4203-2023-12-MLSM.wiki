@@ -10,11 +10,11 @@
 ## Tareas de la historia de usuario
 | Descripción de la tarea                                                                 | Asignado |
 |-----------------------------------------------------------------------------------------|----------|
-| Crear componente para listar artistas. | |
-| Adicionarlos botones para filtrar el tipo de artista que quiero ver (musico o banda). | |
-| Crear pruebas unitarias para la funcionalidad. | |
-| Crear la lógica para ver los listados. | |
-| Crear la lógica para el manejo de errores. | |
+| Crear componente para listar artistas. | @mcastros05 |
+| Adicionarlos botones para filtrar el tipo de artista que quiero ver (musico o banda). | @mcastros05 |
+| Crear pruebas unitarias para la funcionalidad. | @mcastros05 |
+| Crear la lógica para ver los listados. | @mcastros05 |
+| Crear la lógica para el manejo de errores. | @mcastros05 |
 
 ## Criterios de aceptación
 * Dado que soy un visitante, cuando estoy en la sección de artistas deseo ver una opción para ver el listado de músicos disponibles.
