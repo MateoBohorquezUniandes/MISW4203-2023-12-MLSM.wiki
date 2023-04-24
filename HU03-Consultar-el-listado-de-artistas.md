@@ -43,10 +43,22 @@
 ## Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Completo      | La historia no es completa, falta agregar una tarea para crear la lógica de filtrar por tipo de artista. | Lara Simonetti           |
+| Completo      | La historia es completa. | Lara Simonetti           |
 | Consistente   | La historia es consistente. | Lara Simonetti       |
 | Negociable    | La historia es negociable. | Lara Simonetti           |
 | Valiosa       | La historia es valiosa. | Lara Simonetti            |
 | Estimable     | La historia es estimable.  | Lara Simonetti            |
 | Pequeña       | La historia tiene un tamaño apropiado para su desarrollo  | Lara Simonetti            |
 | Comprobable   | La historia es comprobable.  | Lara Simonetti             |
+
+## Inventario de Pruebas
+
+| Identificador | Descripción | Nivel | Tipo | Técnica |
+| ------------- | ----------- | ----- | ---- | ------- |
+| HU03-E00 | Verificación de la Calidad del Código | Unidad | Funcional, Caja blanca | Análisis Estático |
+| HU03-E01 | Validación Artist Model | Unidad | Funcional, Caja Blanca, Positivo | Pruebas Unitarias |
+| HU03-E02 | Validación Artist Model ante errores | Unidad | Funcional, Caja Blanca, Negativo | Pruebas Unitarias |
+| HU03-E03 | Acceder a vista de Artistas al abrir app | Sistema | Funcional, Caja Negra, Positivo | E2E Automation |
+| HU03-E04 | Acceder a vista de Artistas desde otras vistas | Sistema | Funcional, Caja Negra, Positivo | Pruebas Manuales |
+| HU03-E05 | Acceder a vista de Artistas con lista vacía | Sistema | Funcional, Caja Negra, Negativo | E2E Automation |
+| HU03-E06 | Acceder a vista de Artistas conectividad intermitente | Sistema | Funcional, Caja Negra, Negativo | Pruebas Manuales |
