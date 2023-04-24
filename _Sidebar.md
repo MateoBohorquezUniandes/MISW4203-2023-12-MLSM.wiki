@@ -10,7 +10,7 @@
     * [HU06](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU06)
     * [HU07](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU07)
     * [HU08](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU08)
-* [Arquitectura de la Aplicación](Arquitectura-de-la-Aplicacion)
+* [Arquitectura de la Aplicación](Arquitectura-de-la-Aplicación)
 * [Estrategia de Pruebas](Estrategia-de-Pruebas)
 * Sprint 1
   * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
