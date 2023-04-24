@@ -43,7 +43,6 @@
 | Comprobable   | La historia es comprobable | Santiago |
 
 ## Inventario de Pruebas
- descripcion, cantidad de albumes, cantidad de premios
 
 | Identificador | Descripción | Nivel | Tipo | Técnica |
 | ------------- | ----------- | ----- | ---- | ------- |
