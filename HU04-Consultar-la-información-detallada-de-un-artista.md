@@ -18,10 +18,11 @@
 ## Tareas de la historia de usuario
 | Descripción de la tarea                                                                 | Asignado |
 |-----------------------------------------------------------------------------------------|----------|
-| Crear componente para ver el detalle de un artista. | @mcastros05 |
-| Crear pruebas unitarias para la funcionalidad. | @mcastros05 |
-| Crear la lógica para ver el detalle de un artista . | @mcastros05 |
-
+| Crear Componente para el detalle del artista	| @m.castros05 |
+| Crear XML para el detalle del artista	| @m.castros05 |
+| Crear la lógica para obtener el detalle del artista del back-end | @m.castros05 |
+| Crear bind entre modelo y el detalle |@m.castros05 |
+| Crear pruebas unitarias para la funcionalidad	|@m.castros05|
 
 ## Definition of Done
 * puedo ver el detalle de un artista con nombre, descripción, foto, premios y albumes
