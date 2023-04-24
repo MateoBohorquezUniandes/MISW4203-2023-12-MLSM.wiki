@@ -18,9 +18,9 @@
 ## Tareas de la historia de usuario
 | Descripción de la tarea                                                                 | Asignado |
 |-----------------------------------------------------------------------------------------|----------|
-| Crear componente para ver el detalle de un artista. | |
-| Crear pruebas unitarias para la funcionalidad. | |
-| Crear la lógica para ver el detalle de un artista . | |
+| Crear componente para ver el detalle de un artista. | @mcastros05 |
+| Crear pruebas unitarias para la funcionalidad. | @mcastros05 |
+| Crear la lógica para ver el detalle de un artista . | @mcastros05 |
 
 
 ## Definition of Done
@@ -34,10 +34,25 @@
 ## Revisión
 | Criterio      | Comentario       | Realizado por | Corregido |
 |---------------|------------------|---------------|-----------|
-| Completo      | Hacen falta los mockups para completar la historia | Santiago |
+| Completo      | La historia es completa | Santiago |
 | Consistente   | La historia es consistente | Santiago |
 | Negociable    | La historia es negociable | Santiago |
 | Valiosa       | La historia es valiosa | Santiago |
 | Estimable     | Es necesario revisar los criterios de las listas para poder estimar la historia | Santiago |
 | Pequeña       | Las listas de álbumes y premios hacen que la historia sea completa y dependiente de otras | Santiago |
 | Comprobable   | La historia es comprobable | Santiago |
+
+## Inventario de Pruebas
+ descripcion, cantidad de albumes, cantidad de premios
+
+| Identificador | Descripción | Nivel | Tipo | Técnica |
+| ------------- | ----------- | ----- | ---- | ------- |
+| HU04-E00 | Verificación de la Calidad del Código | Unidad | Funcional, Caja blanca | Análisis Estático |
+| HU04-E01 | Abrir Detalle Correctamente | Unidad | Funcional, Caja Blanca, Positivo | Pruebas Unitarias |
+| HU04-E02 | Abrir Detalle Sin Foto | Unidad | Funcional, Caja Blanca, Negativo | Pruebas Unitarias |
+| HU04-E03 | Abrir Detalle Sin Nombre | Unidad | Funcional, Caja Blanca, Negativo | Pruebas Unitarias |
+| HU04-E04 | Abrir Detalle Sin Descripción | Unidad | Funcional, Caja Blanca, Negativo | Pruebas Unitarias |
+| HU04-E05 | Abrir Detalle Sin Cantidad de Álbumes | Unidad | Funcional, Caja Blanca, Negativo | Pruebas Unitarias |
+| HU04-E06 | Abrir Detalle Sin Cantidad de Premios | Unidad | Funcional, Caja Blanca, Negativo | Pruebas Unitarias |
+| HU04-E07 | Acceder a Detalle Desde Lista de Artistas | Sistema | Funcional, Caja Negra, Positivo | E2E Automation |
+| HU04-E08 | Acceder a Detalle Conectividad Intermitente | Sistema | Funcional, Caja Negra, Negativo | Pruebas Manuales |
