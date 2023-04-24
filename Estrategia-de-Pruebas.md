@@ -15,16 +15,15 @@ las funcionalidades a probar son: <br/>
     * [HU05: Consultar listado de coleccionistas](HU05)
     * [HU06: Crear un álbum](HU06)
 
-**Importante**: Las historias de usuario contienen los escenarios de prueba para cada historia de usuario.
-
+**Importante**: Las historias de usuario contienen el inventario de pruebas para cada historia de usuario.
 
 
 ## Contexto de la estrategia de pruebas
 
 ### Objetivos
-1. Ejecutar los flujos principales funcionalidades de la aplicación correspondientes al Sprint
-2. Detectar defectos/bugs introducidos durante la implementación de las funcionalidades
-3. Garantizar el uso de buenas prácticas y estándares para el desarrollo de código
+1. Ejecutar los flujos principales funcionalidades de la aplicación correspondientes al Sprint.
+2. Detectar defectos/bugs introducidos durante la implementación de las funcionalidades.
+3. Garantizar el uso de buenas prácticas y estándares para el desarrollo de código.
 
 ### Duración
 La estrategia de pruebas se implementará de manera continua para cada uno de los Sprints establecidos (3 Sprints, duración de 2 semanas por Sprint). Las fechas definidas para cada iteración/Sprint se encuentran registradas en los [_Milestones_ del repositorio](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/milestones).
