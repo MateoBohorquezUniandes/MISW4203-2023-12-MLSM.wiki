@@ -10,10 +10,12 @@
 ## Tareas de la historia de usuario
 | Descripción de la tarea                                                                 | Asignado |
 |-----------------------------------------------------------------------------------------|----------|
-| Crear componente para listar artistas. | @mcastros05 |
-| Adicionarlos botones para filtrar el tipo de artista que quiero ver (musico o banda). | @mcastros05 |
-| Crear pruebas unitarias para la funcionalidad. | @mcastros05 |
-| Crear la lógica para ver los listados. | @mcastros05 |
+|Crear Componente para la lista de artistas| @m.castros05	|
+|Crear XML para lista de artistas | @m.castros05	|
+|Crear la lógica para obtener los músicos del back-end | @m.castros05	|
+|Crear la lógica para obtener los bandas del back-end | @m.castros05	|
+|Crear bind entre modelo y lista | @m.castros05	|
+|Crear pruebas unitarias para la funcionalidad | @m.castros05	|
 | Crear la lógica para el manejo de errores. | @mcastros05 |
 
 ## Criterios de aceptación
