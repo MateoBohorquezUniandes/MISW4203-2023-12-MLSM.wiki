@@ -133,10 +133,13 @@ Realizar planes de avance para la semana.
 ### Agenda
 * Arribo.
 * Planeación de las reuniones de la semana.
-* **Decisión:** A partir de la semana que viene, las reuniones del jueves son a las 20:30 hora Colombia.
+  * **Decisión:** A partir de la semana que viene, las reuniones del jueves son a las 20:30 hora Colombia.
+* Planeación de los milestones de la semana.
+* Revisión de problemas de ejecución del código base.
+* Aclaración de la documentación de las pruebas.
 * Cierre.
 ### Conclusión de la reunión
-Cada miembro del grupo va a continuar su desarollo.
+Cada miembro del grupo va a continuar su desarrollo.
 
 # Reuniones Sprint 2
 
