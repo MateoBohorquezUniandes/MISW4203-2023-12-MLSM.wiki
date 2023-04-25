@@ -116,6 +116,28 @@ Slack Huddle & Miro
 ### Conclusión de la reunión
 Cada miembro del grupo va a actualizar sus issues en GitHub con la estimación resultante de la ceremonia de planeación luego de la reunión.
 
+## Reunión W4
+### Fecha, hora, y lugar de la reunión 
+Lunes, 24 de abril, 2023
+<br>
+9:00 pm – 10:45 pm hora Colombia / 7:00 pm – 8:45 pm hora del Pacífico
+<br>
+Slack Huddle
+### Asistentes
+* Iván Mateo Bohórquez Pérez 
+* Melissa Isabel Castro Sarmiento 
+* Santiago Cortés Fernández 
+* Lara Simonetti
+### Objetivo de la reunión
+Realizar planes de avance para la semana.
+### Agenda
+* Arribo.
+* Planeación de las reuniones de la semana.
+* **Decisión:** A partir de la semana que viene, las reuniones del jueves son a las 20:30 hora Colombia.
+* Cierre.
+### Conclusión de la reunión
+Cada miembro del grupo va a continuar su desarollo.
+
 # Reuniones Sprint 2
 
 # Reuniones Sprint 3
