@@ -22,7 +22,7 @@ evaluación para asegurar que todo el contenido haya sido completado.
 ### Horarios (Franjas Horarias)
 A continuación, se definen los horarios de trabajo de equipo para las siguientes 8 semanas:
 * Lunes: 9:00 pm hora Colombia / 7:00 pm hora Pacífica
-* Jueves: 9:00 pm hora Colombia / 7:00 pm hora Pacífica
+* Jueves: 8:30 pm hora Colombia / 6:30 pm hora Pacífica
 * Domingo: 6:00 pm hora Colombia / 4:00 pm hora Pacífica
 ### Medios de Comunicación
 Se utilizará Slack como herramienta principal para la comunicación del equipo.
