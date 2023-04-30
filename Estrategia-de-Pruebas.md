@@ -13,7 +13,7 @@ las funcionalidades a probar son: <br/>
     * [HU01: Consultas catálogo de álbumes](HU01)
     * [HU03: Consultar el listado de artistas](HU03)
     * [HU05: Consultar listado de coleccionistas](HU05)
-    * [HU06: Crear un álbum](HU06)
+    * [HU07: Crear un álbum](HU06)
 
 **Importante**: Las historias de usuario contienen el inventario de pruebas para cada historia de usuario.
 
