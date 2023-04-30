@@ -1,6 +1,8 @@
 # Resultados de la ejecución de pruebas del Sprint 1
 ## HU01: Consultas catálogo de álbumes
 
+Los resultados obtenidos durante la ejecución de escenarios de pruebas para la consulta al catálogo de álbumes puede ser encontrada en el detalle de la Historia de usuario ([link](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU01#inventario-de-pruebas))
+
 ## HU03: Consultar el listado de artistas
 
 ## HU05: Consultar listado de coleccionistas
