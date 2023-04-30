@@ -5,7 +5,7 @@ Los resultados obtenidos durante la ejecución de escenarios de pruebas para la 
 
 ## HU03: Consultar el listado de artistas
 Los resultados obtenidos durante la ejecución de escenarios de pruebas para la consulta al catálogo de artistas pueden ser encontrados en el detalle de la Historia de usuario
-[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/m_castros_uniandes_edu_co/EXJH7jlJnVlOsFVadz0coKcBrNTym4FlXdEVjdz76pSFVA?e=dQJski)
+[Link](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU03-Consultar-el-listado-de-artistas)
 
 ## HU05: Consultar listado de coleccionistas
 
