@@ -55,12 +55,9 @@
 
 ## Inventario de Pruebas
 
-| Identificador | Descripción | Nivel | Tipo | Técnica |
-| ------------- | ----------- | ----- | ---- | ------- |
-| HU03-E00 | Verificación de la Calidad del Código | Unidad | Funcional, Caja blanca | Análisis Estático |
-| HU03-E01 | Validación Artist Model | Unidad | Funcional, Caja Blanca, Positivo | Pruebas Unitarias |
-| HU03-E02 | Validación Artist Model ante errores | Unidad | Funcional, Caja Blanca, Negativo | Pruebas Unitarias |
-| HU03-E03 | Acceder a vista de Artistas al abrir app | Sistema | Funcional, Caja Negra, Positivo | E2E Automation |
-| HU03-E04 | Acceder a vista de Artistas desde otras vistas | Sistema | Funcional, Caja Negra, Positivo | Pruebas Manuales |
-| HU03-E05 | Acceder a vista de Artistas con lista vacía | Sistema | Funcional, Caja Negra, Negativo | E2E Automation |
-| HU03-E06 | Acceder a vista de Artistas conectividad intermitente | Sistema | Funcional, Caja Negra, Negativo | Pruebas Manuales |
+| Identificador | Descripción                                                              | Nivel   | Tipo                            | Técnica          | Resultados                                                                                                                                                                                                                                                                                    | Incidencia |
+|---------------|--------------------------------------------------------------------------|---------|---------------------------------|------------------|----------------------|------------|
+| HU03-E01      | Navegar a vista de Artistas al abrir la app                              | Sistema | Funcional,Caja Negra, Positiva  | Manual Testing   | Para esta prueba, se utilizó el emulador virtual de Android SDK; Utilizando un Pixel 3a (Android Lollipop v22), se ejecutó la aplicación y se puede observar que podemos navegar al listado de artistas     [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/m_castros_uniandes_edu_co/ESzkgGW3KotGvhn_15nGTJ8B-k3voJmnxaOpka3EzjAI_g?e=K2fLNy)                                                                                   |     N/A       |
+| HU03-E02      | Acceder a la vista de artistas y poder ver la lista completa de artistas | Sistema | Funcional. Caja Negra, Positivo | Manual Testing   | Para esta prueba, se utilizó el emulador virtual de Android SDK; Utilizando un Pixel 3a (Android Lollipop v22), se ejecutó la aplicación y se puede observar que haciendo uso del scroll se logra ver todos los artistas   [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/m_castros_uniandes_edu_co/EXJH7jlJnVlOsFVadz0coKcBrNTym4FlXdEVjdz76pSFVA?e=dQJski)                                                                   |        N/A    |
+| HU03-03       | Navegar a la vista de artistas sin conectividad                          | Sistema | Funcional, Caja Negra, Negativo | Pruebas Manuales | Para esta prueba, se utilizó el emulador virtual de Android SDK; Utilizando un Pixel 3a  (Android Lollipop v22) para ejecutar la prueba fue posible observar que la aplicación no genera errores de compilación al no presentar conectividad, y que se muestra un mensaje de error al usuario [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/m_castros_uniandes_edu_co/EUgkvlSYwnRNlFFFbpRVry4BYm64lKuO8zzfp78puXZpSg?e=gIM5vB)|       N/A     |
+
