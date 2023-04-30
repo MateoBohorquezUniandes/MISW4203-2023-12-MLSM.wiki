@@ -8,6 +8,7 @@ Los resultados obtenidos durante la ejecución de escenarios de pruebas para la 
 [Link](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU03-Consultar-el-listado-de-artistas)
 
 ## HU05: Consultar listado de coleccionistas
+Los resultados obtenidos durante la ejecución de escenarios de pruebas para la consulta del listado de coleccionistas pueden ser encontrados en el detalle de la Historia de usuario [Link](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU05)
 
 ## HU07: Crear un álbum
 Los resultados obtenidos durante la ejecución de escenarios de pruebas para la creación de álbumes pueden ser encontrados en el detalle de la historia de usuario ([link](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/HU07))
