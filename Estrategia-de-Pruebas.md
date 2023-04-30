@@ -60,7 +60,7 @@ Las técnicas de pruebas a emplear son:
 | ----- | ---- | ------- | --------- |
 | Unidad | Funcionales, Caja Blanca | Análisis estático del código | #2, #3 |
 | Unidad | Funcionales, Caja Blanca (Positivas y Negativas) | Pruebas Unitarias | #1, #2 |
-| Sistema | Funcionales, Caja Negra  (Positivas y Negativas) | E2E Automatizadas | #1, #2 |
+| Sistema | Funcionales, Caja Negra  (Positivas y Negativas) | E2E Automatizadas (a realizar en el sprint 2 en adelante) | #1, #2 |
 | Sistema | Funcionales, Caja Negra  (Positivas y Negativas) | Pruebas Manuales | #1, #2 |
 
 ### Ambiente de pruebas
