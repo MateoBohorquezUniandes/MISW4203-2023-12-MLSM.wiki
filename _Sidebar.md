@@ -14,6 +14,7 @@
 * [Estrategia de Pruebas](Estrategia-de-Pruebas)
 * Sprint 1
   * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
+  * [Resultados de las Pruebas del Sprint 1](Resultados-de-las-Pruebas-del-Sprint-1)
 * Sprint 2
   * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
 * Sprint 3
