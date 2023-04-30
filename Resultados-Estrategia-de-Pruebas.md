@@ -8,6 +8,11 @@ Los resultados obtenidos durante la ejecución de escenarios de pruebas para la 
 ## HU05: Consultar listado de coleccionistas
 
 ## HU07: Crear un álbum
+
+| Identificador	| Descripción	| Nivel	| Tipo	| Técnica | Resultados | Incidencias |
+|---------------|---------------|-------|-------|---------|------------|-------------|
+| HU07-E00 | Verificación de la Calidad del Código | Unidad | Funcional, caja blanca | Análisis estático | De 476 líneas involucradas en la funcionalidad, se ven warnings del linter en 13 de ellas. Particularmente, se observan advertencias sobre hardcoded strings en el layout XML del fragmento. | [HU07-101](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/issues/62) |
+
 | Identificador de la prueba | Descripción del escenario | Fecha | Tipo | Técnica | Errores encontrados (Issue) |
 |----------------------------|---------------------------|-------|--------|------|-----------------------------|
 | HU07-E00 | Verificación de la Calidad del Código | Se ejecutó continuamente durante el desarrollo | Funcional, caja blanca | Análisis estático | N/A |
