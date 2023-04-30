@@ -6,10 +6,6 @@
 ## HU05: Consultar listado de coleccionistas
 
 ## HU07: Crear un álbum
-| Identificador de la prueba | Fecha | Tester | Tipo | 
-
-"Fecha 
-(dd/mm/aaaa)"	Autor/Tester	Funcionalidad	"Requerimiento
-(Func., No func.)"	"Tipo de escenario
-(Positivo, Negativo, Mix)"	Nombre del escenario	Enlace a video de la prueba	"Errores encontrados
- (Id de las incidencias)"
+| Identificador de la prueba | Fecha | Tester | Tipo | Descripción del escenario | Errores encontrados (Issue) |
+|----------------------------|-------|--------|------|---------------------------|-----------------------------|
+| | | | | | |
