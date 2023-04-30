@@ -6,6 +6,6 @@
 ## HU05: Consultar listado de coleccionistas
 
 ## HU07: Crear un álbum
-| Identificador de la prueba | Fecha | Tester | Tipo | Descripción del escenario | Errores encontrados (Issue) |
-|----------------------------|-------|--------|------|---------------------------|-----------------------------|
-| HU07-E00 | Se ejecutó continuamente durante el desarrollo | Lara | Funcional, caja blanca. | Verificación de la calidad del código. | N/A |
+| Identificador de la prueba | Descripción del escenario | Fecha | Tester | Tipo | Errores encontrados (Issue) |
+|----------------------------|---------------------------|-------|--------|------|-----------------------------|
+| HU07-E00 | Verificación de la calidad del código | Se ejecutó continuamente durante el desarrollo | Lara | Funcional, caja blanca | N/A |
