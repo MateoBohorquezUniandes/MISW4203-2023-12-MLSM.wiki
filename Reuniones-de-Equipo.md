@@ -178,6 +178,7 @@ Jueves, 4 de mayo, 2023
 Slack Huddle & Miro
 ### Imagen de la retrospectiva
 <img width="724" alt="retrospectiva-iteracion-1" src="https://user-images.githubusercontent.com/103398826/236367627-4405334a-4114-4f00-8068-d38db7a3e086.png">
+
 ### Imagen del _Burndown Chart_
 
 
