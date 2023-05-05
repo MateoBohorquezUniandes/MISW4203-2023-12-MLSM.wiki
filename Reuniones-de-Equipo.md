@@ -141,6 +141,7 @@ Realizar planes de avance para la semana.
 ### Conclusión de la reunión
 Cada miembro del grupo va a continuar su desarrollo.
 
+# Reuniones Sprint 2
 ## Reunión W5
 ### Fecha, hora, y lugar de la reunión 
 Lunes, 1 de mayo, 2023
@@ -167,7 +168,5 @@ Realizar planes de avance para la semana.
 * Cierre.
 ### Conclusión de la reunión
 Cada miembro del grupo va a continuar su desarrollo.
-
-# Reuniones Sprint 2
 
 # Reuniones Sprint 3
