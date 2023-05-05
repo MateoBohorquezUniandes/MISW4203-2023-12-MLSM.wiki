@@ -180,6 +180,7 @@ Slack Huddle & Miro
 <img width="724" alt="retrospectiva-iteracion-1" src="https://user-images.githubusercontent.com/103398826/236367627-4405334a-4114-4f00-8068-d38db7a3e086.png">
 
 ### Imagen del _Burndown Chart_
+![Burndown Chart](https://user-images.githubusercontent.com/111428291/236369052-4a821d62-a2f0-43b3-88a4-c6724aa4209b.jpg)
 
 
 ### Agenda
