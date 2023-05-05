@@ -160,7 +160,7 @@ Realizar planes de avance para la semana.
 * Planeación de las reuniones de la semana.
   * **Decisión:** En la reunión del jueves se hará la retrospectiva.
 * Planeación de los milestones de la iteración.
-  * **Decisión:** Santiago completará su historia para el lunes para que Lara pueda hacer la suya.
+  * **Decisión:** Santiago completará su historia el lunes para que Lara pueda hacer la suya.
 * Revisión de issues resultantes de la iteración pasada.
 * Discusión de micro-optimizaciones a implementar.
   * **Decisión:** Nos vamos a basar en la recomendaciones del linter de Android.
