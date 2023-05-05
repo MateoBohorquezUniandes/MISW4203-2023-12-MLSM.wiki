@@ -169,4 +169,25 @@ Realizar planes de avance para la semana.
 ### Conclusión de la reunión
 Cada miembro del grupo va a continuar su desarrollo.
 
+## Retrospectiva y planeación
+### Fecha, hora, y lugar de la reunión 
+Jueves, 4 de mayo, 2023
+<br>
+9:00 pm – 10:30 pm hora Colombia / 7:00 pm – 8:30 pm hora del Pacífico
+<br>
+Slack Huddle & Miro
+### Imagen de la retrospectiva
+<img width="724" alt="retrospectiva-iteracion-1" src="https://user-images.githubusercontent.com/103398826/236367627-4405334a-4114-4f00-8068-d38db7a3e086.png">
+### Imagen del _Burndown Chart_
+
+
+### Agenda
+* Conversación sobre la coevaluación.
+* Se realiza el _burndown chart_.
+* Se realiza la retrospectiva en Miro individualmente.
+* Discusión y selección de pasos a seguir.
+* Se realiza la ceremonia de planeación.
+### Conclusión de la reunión
+Se continua el desarrollo con las observaciones realizadas.
+
 # Reuniones Sprint 3
