@@ -192,4 +192,29 @@ Slack Huddle & Miro
 ### Conclusión de la reunión
 Se continua el desarrollo con las observaciones realizadas.
 
+## Reunión W5
+### Fecha, hora, y lugar de la reunión 
+Lunes, 8 de mayo, 2023
+<br>
+9:00 pm – 10:00 pm hora Colombia / 7:00 pm – 8:00 pm hora del Pacífico
+<br>
+Slack Huddle
+### Asistentes
+* Iván Mateo Bohórquez Pérez 
+* Melissa Isabel Castro Sarmiento 
+* Santiago Cortés Fernández 
+* Lara Simonetti
+### Objetivo de la reunión
+Realizar planes de avance para la semana.
+### Agenda
+* Arribo.
+* ¡Cumple de Lara!
+* Planeación de documentación de las micro optimizaciones.
+  * **Decisión:** se va a crear una nueva página en la wiki para documentarlas. Cada integrante va a colocar el detalle de las micro optimizaciones aplicadas a sus historias.
+  * **Decisión:** cada integrante va a desarrollar la historia asignada restante.
+* Planeación de las reuniones de la semana.
+* Cierre.
+### Conclusión de la reunión
+Cada miembro del grupo va a continuar su desarrollo.
+
 # Reuniones Sprint 3
