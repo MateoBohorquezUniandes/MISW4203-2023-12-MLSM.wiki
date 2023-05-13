@@ -21,3 +21,7 @@ En esta historia se implementaron micro-optimizaciones mediante:
 ## HU06
 
 ## HU08
+En esta historia se implementaron micro-optimizaciones mediante:
+* Reemplazar hardcoded strings en `fragment_add_track.xml`.
+* No utilizar colores de fondo en ciertos elementos de `fragment_add_track.xml` para optimizar el pintado de la vista.
+* Incorporar data binding en `AddTrackFragment.kt` en lugar de `findViewbyID` para disminuir el consumo de energía.
