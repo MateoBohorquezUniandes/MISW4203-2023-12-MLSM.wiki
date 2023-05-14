@@ -18,5 +18,6 @@
 * Sprint 2
   * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
   * [Documentación de Micro Optimizaciones](Documentación-de-Micro-Optimizaciones)
+  * [Resultados Estrategia de Pruebas (Iteración 2)](Resultados-Estrategia-de-Pruebas-(Iteración-2))
 * Sprint 3
   * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
