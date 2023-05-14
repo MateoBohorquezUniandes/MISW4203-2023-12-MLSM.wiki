@@ -192,7 +192,7 @@ Slack Huddle & Miro
 ### Conclusión de la reunión
 Se continua el desarrollo con las observaciones realizadas.
 
-## Reunión W5
+## Reunión W6
 ### Fecha, hora, y lugar de la reunión 
 Lunes, 8 de mayo, 2023
 <br>
@@ -209,7 +209,7 @@ Realizar planes de avance para la semana.
 ### Agenda
 * Arribo.
 * ¡Cumple de Lara!
-* Planeación de documentación de las micro optimizaciones.
+* Planeación de documentación de las micro-optimizaciones.
   * **Decisión:** se va a crear una nueva página en la wiki para documentarlas. Cada integrante va a colocar el detalle de las micro optimizaciones aplicadas a sus historias.
   * **Decisión:** cada integrante va a desarrollar la historia asignada restante.
 * Planeación de las reuniones de la semana.
