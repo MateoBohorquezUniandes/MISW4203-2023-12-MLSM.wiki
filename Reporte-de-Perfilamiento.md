@@ -62,4 +62,31 @@ El gráfico nos muestra que la el mayor consumo de memoria fue para almacenar ot
 
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/44a80b3b-fe7c-4640-9fdb-23fbca59338b)
 
+## Dispositivo 3
+
+## Contexto de perfilamiento
+**Dipositivo:** Pixel 2<br>
+**Versión de Android:** 7 <br>
+**Versión de Kernel:** 3.18.484.4.0
+
+## Resultados
+Al iniciar la aplicación se producen las primeras peticiones al back-end y el pintado de todas las historias de listado (HU01, HU03, HU05). Este proceso mostró un máximo uso de CPU del 21%. Esta es la cantidad más alta que se observó durante este perfilamiento
+
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/b131e76c-e551-4d20-bd23-e55381211d67)
+
+Al iterar entre estas historias (HU01, HU03, HU05) se pudo observar un máximo uso de CPU de la aplicación de un 26% con 19 hilos de ejecución.
+
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/4ea81e39-0cf0-497e-a155-a10eb4f0cd8a)
+
+
+Logramos observar un uso de CPU ligeramente menor con las historias de creación (HU07 y HU08). El pico máximo de CPU fue del 20%
+
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/c0bd5d59-6717-4d85-b428-8e4b0234f7c0)
+
+El gráfico nos muestra que la el mayor consumo de memoria fue para almacenar código de Java con 9,5 MB
+
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/ba964105-1cb2-4cd7-aa4e-803b0a6d0389)
+
+Este es el dispositivo mas viejo empleado por nosotros, de ahí los aumentos en el consumo de CPU y memoria.
+
 
