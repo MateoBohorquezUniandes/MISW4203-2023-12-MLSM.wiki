@@ -1,18 +1,35 @@
-# Dispositivo 1
+# Reporte del perfilamiento de la aplicación
 
-## Contexto de pruebas
+## Historias a perfilar
+
+* HU01: Consultar catálogo de álbumes
+* HU03: Consultar el listado de artistas
+* HU05: Consultar listado de coleccionistas
+* HU07: Crear un álbum	
+* HU08: Asociar tracks con un álbum
+
+## Dispositivo 1
+
+## Contexto de perfilamiento
 **Dipositivo:** Samsung S10+ <br>
 **Versión de Android:** 12 <br>
 **Versión de Kernel:** 4.14.113-25257816
 
-## Historias a perfilar
+## Resultados
+Al iniciar la aplicación se producen las primeras peticiones al back-end y el pintado de todas las historias de listado (HU01, HU03, HU05). Este proceso mostró un máximo uso de memoria del 10%. 
 
-### HU01: Consultar catálogo de álbumes
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/d2d7d510-4309-4bcd-8879-0945f905c959)
 
-### HU03: Consultar el listado de artistas
+Al iterar entre estas historias (HU01, HU03, HU05) se pudo observar un máximo uso de memoria de la aplicación de un 9% con 45 hilos de ejecución.
 
-### HU05: Consultar listado de coleccionistas
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/fe70f4e1-6bac-461e-94bd-f888e6c5e789)
 
-### HU07: Crear un álbum	
+Logramos observar el mayor uso de memoria con las historias de creación (HU07 y HU08). El pintado de HU08 utilizó un 9% de memoria, mientras que el proceso de creación del álbum y el regreso a la lista de álbumes llegó a tomar un máximo de 5%.
 
-### HU08: Asociar tracks con un álbum
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/02380ec7-a86b-439d-a7a6-35b7308f55dc)
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/bf3821b3-c23a-4229-97f5-450f2db8820a)
+
+Finalmente, la ejecución de HU07 mostró que el pintado de su vista (6%) utilizó más memoria que la creación de tracks y la vuelta al fragmento anterior (4%).
+
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/4097effc-2a1d-4598-8e7b-5b408112192b)
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/c2b8023c-32e1-473a-8c28-1902364587cb)
