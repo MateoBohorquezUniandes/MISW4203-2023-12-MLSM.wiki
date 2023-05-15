@@ -33,3 +33,6 @@ Finalmente, la ejecución de HU07 mostró que el pintado de su vista (6%) utiliz
 
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/4097effc-2a1d-4598-8e7b-5b408112192b)
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/c2b8023c-32e1-473a-8c28-1902364587cb)
+
+El gráfico siguiente corrobora lo observado al mostrar que el mayor costo en memoria fue el de los gráficos.
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/d99da9f1-99c5-46d5-a44b-ffbcbf2add4e)
