@@ -1,8 +1,8 @@
 # Dispositivo 1
 
 ## Contexto de pruebas
-**Dipositivo:** Samsung S10+ </br>
-**Versión de Android:** 12 </br>
+**Dipositivo:** Samsung S10+ <br>
+**Versión de Android:** 12 <br>
 **Versión de Kernel:** 4.14.113-25257816
 
 ## Historias a perfilar
