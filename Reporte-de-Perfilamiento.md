@@ -24,7 +24,7 @@ Al iterar entre estas historias (HU01, HU03, HU05) se pudo observar un máximo u
 
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/fe70f4e1-6bac-461e-94bd-f888e6c5e789)
 
-Logramos observar el mayor uso de memoria con las historias de creación (HU07 y HU08). El pintado de HU08 utilizó un 9% de memoria, mientras que el proceso de creación del álbum y el regreso a la lista de álbumes llegó a tomar un máximo de 5%.
+Logramos observar un uso de memoria ligeramente menor con las historias de creación (HU07 y HU08). El pintado de HU08 utilizó un 9% de memoria, mientras que el proceso de creación del álbum y el regreso a la lista de álbumes llegó a tomar un máximo de 5%.
 
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/02380ec7-a86b-439d-a7a6-35b7308f55dc)
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/bf3821b3-c23a-4229-97f5-450f2db8820a)
