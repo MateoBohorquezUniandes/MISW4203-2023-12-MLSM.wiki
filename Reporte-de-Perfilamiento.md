@@ -50,13 +50,16 @@ Al iniciar la aplicación se producen las primeras peticiones al back-end y el p
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/0ff4beef-73ba-40b4-ac3c-5cad20b1692d)
 
 Al iterar entre estas historias (HU01, HU03, HU05) se pudo observar un máximo uso de memoria de la aplicación de un 21% con 49 hilos de ejecución.
+
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/c13eb66c-ab30-4ebe-8852-6edfbba34b53)
 
 
 Logramos observar un uso de memoria ligeramente menor con las historias de creación (HU07 y HU08). El pico máximo de memoria fue del 18%
+
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/23404abd-92f7-4325-ad54-5289c2d14745)
 
 El gráfico nos muestra que la el mayor consumo de memoria fue para almacenar otro tipo fuera del código, y que el mayor pico fue al inicio de la aplicación
+
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/44a80b3b-fe7c-4640-9fdb-23fbca59338b)
 
 
