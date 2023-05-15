@@ -16,7 +16,7 @@
 **Versión de Kernel:** 4.14.113-25257816
 
 ## Resultados
-Al iniciar la aplicación se producen las primeras peticiones al back-end y el pintado de todas las historias de listado (HU01, HU03, HU05). Este proceso mostró un máximo uso de memoria del 10%. 
+Al iniciar la aplicación se producen las primeras peticiones al back-end y el pintado de todas las historias de listado (HU01, HU03, HU05). Este proceso mostró un máximo uso de memoria del 10%. Esta es la cantidad más alta que se observó durante este perfilamiento, mostrando que el pintado de GUI tiene la mayor carga en memoria.
 
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/d2d7d510-4309-4bcd-8879-0945f905c959)
 
