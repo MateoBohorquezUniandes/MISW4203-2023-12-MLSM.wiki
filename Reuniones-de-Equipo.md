@@ -218,3 +218,28 @@ Realizar planes de avance para la semana.
 Cada miembro del grupo va a continuar su desarrollo.
 
 # Reuniones Sprint 3
+
+## Reunión W7
+### Fecha, hora, y lugar de la reunión 
+Lunes, 16 de mayo, 2023
+<br>
+9:00 pm – 10:00 pm hora Colombia / 7:00 pm – 8:00 pm hora del Pacífico
+<br>
+Slack Huddle
+### Asistentes
+* Iván Mateo Bohórquez Pérez 
+* Melissa Isabel Castro Sarmiento 
+* Santiago Cortés Fernández 
+* Lara Simonetti
+### Objetivo de la reunión
+Realizar planes de avance para la semana.
+### Agenda
+* Arribo.
+* Identificación de _milestones_ de esta iteración.
+    * **Decisión:** Esta semana terminaremos de implementar las historias para que la semana siguiente sólo se hagan pruebas.
+* Discusión de issues de la iteración pasada.
+* Conversación sobre UX y accesibilidad.
+* Planeación de las reuniones de la semana.
+* Cierre.
+### Conclusión de la reunión
+Cada miembro del grupo va a continuar su desarrollo.
