@@ -243,3 +243,21 @@ Realizar planes de avance para la semana.
 * Cierre.
 ### Conclusión de la reunión
 Cada miembro del grupo va a continuar su desarrollo.
+
+## Retrospectiva y planeación
+### Fecha, hora, y lugar de la reunión 
+Jueves, 18 de mayo, 2023
+<br>
+9:00 pm – 10:30 pm hora Colombia / 7:00 pm – 8:30 pm hora del Pacífico
+<br>
+Slack Huddle & Miro
+### Imagen de la retrospectiva
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/a57a814c-95ee-4c2f-af45-5d151f03ac3c)
+### Agenda
+* Conversación sobre la coevaluación.
+* Se realiza la retrospectiva en Miro individualmente.
+* Discusión y selección de pasos a seguir.
+* Se realiza la ceremonia de planeación.
+### Conclusión de la reunión
+Luego de la reunión, resolveremos en grupo los conflictos entre develop y main en grupo.
+
