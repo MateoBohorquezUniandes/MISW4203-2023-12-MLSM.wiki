@@ -244,7 +244,7 @@ Realizar planes de avance para la semana.
 ### Conclusión de la reunión
 Cada miembro del grupo va a continuar su desarrollo.
 
-## Retrospectiva y planeación
+## Retrospectiva (iteración 2) y planeación (iteración 3)
 ### Fecha, hora, y lugar de la reunión 
 Jueves, 18 de mayo, 2023
 <br>
