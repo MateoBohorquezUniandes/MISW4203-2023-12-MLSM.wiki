@@ -4,7 +4,10 @@
 ## HU03
 
 ## HU05
-
+Se implementaron las siguientes micro-optimizaciones:
+* Eliminar importes sin usar en `TestCollectorsList.java`,`CollectorServiceAdapter.kt`.
+* Eliminar redundancia de retorno nulo en `CollectorListFragment.kt`
+* Concatenaciones de Strings se convierten en plantillas en `CollectorServiceAdapter.kt`
 ## HU07
 En esta historia se implementaron micro-optimizaciones mediante:
 * Reemplazar hardcoded strings en `album_create_fragment.xml`.
@@ -19,7 +22,12 @@ En esta historia se implementaron micro-optimizaciones mediante:
 ## HU04
 
 ## HU06
-
+Se implementaron las siguientes micro-optimizaciones:
+* Eliminar importes sin usar en `TestDetailCollector.java`,`CollectorDetailAdapter.kt`,`CollectorDetailFragment.kt`,`CollectorRepository.kt`,`CommentsRepository.kt`.
+* Eliminar tipo declarado de forma explicita en `CollectorServiceAdapter.kt`
+* Eliminar redundancia de retorno nulo en `CollectorDetail.kt`
+* Eliminar variables innecesarias en ´CollectorServiceAdapter.kt´
+* Concatenaciones de Strings se convierten en plantillas en `CollectorServiceAdapter.kt`
 ## HU08
 En esta historia se implementaron micro-optimizaciones mediante:
 * Reemplazar hardcoded strings en `fragment_add_track.xml`.
