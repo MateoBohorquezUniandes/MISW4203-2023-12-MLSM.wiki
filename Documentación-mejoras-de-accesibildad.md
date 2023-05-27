@@ -43,16 +43,20 @@ Se agrega la altura mínima para los elementos y se implementa _ScrollView_ para
 <img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/2f742158-1fa6-4903-85c3-e7879abfcfe8" alt="app-screen" width="300" height="auto" />
 <img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/536581d9-3cf8-4ead-9580-b5abb1f3b872" alt="app-screen" width="300" height="auto" />
 
-_Nota:_ en estas capturas los campos parecen tener menor altura ya que se tomaron desde otro dispositivo.
+**Nota** en estas capturas los campos parecen tener menor altura ya que se tomaron desde otro dispositivo.
 
 ### Error 2: Contraste
 El contraste es demasiado bajo entre varios elementos de texto del formulario y sus fondos.
+
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/6165bf49-fbac-4af3-87f7-8167202d831b)
 <img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/2f742158-1fa6-4903-85c3-e7879abfcfe8" alt="app-screen" width="300" height="auto" />
+
 ### Solución
 Se seleccionan otros colores para aumentar el contraste.
 
+<img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/e1245fad-60a5-4fae-b4ec-a1bc4ba46cb5" alt="app-screen" width="300" height="auto" />
 
+**Nota:** en este caso se presenta una situación de contienda con el uso de memoria ya que el fondo de elementos _TextInputEditText_ se debe pintar dos veces para mejorar el contraste.
 
 
 
