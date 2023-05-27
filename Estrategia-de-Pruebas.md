@@ -13,7 +13,14 @@ las funcionalidades a probar son: <br/>
     * [HU01: Consultas catálogo de álbumes](HU01)
     * [HU03: Consultar el listado de artistas](HU03)
     * [HU05: Consultar listado de coleccionistas](HU05)
-    * [HU07: Crear un álbum](HU06)
+    * [HU07: Crear un álbum](HU07)
+* __Sprint 2:__
+    * [HU08: Asociar tracks con un álbum](HU08)
+* __Sprint 3:__
+   * [HU02: Consultar la Información Detallada de un Álbum](HU02)
+   * [HU04: Consultar la información detallada de un artista](HU04)
+   * [HU06: Consultar la información detallada de coleccionista](HU06)
+
 
 **Importante**: Las historias de usuario contienen el inventario de pruebas para cada historia de usuario.
 
@@ -24,6 +31,7 @@ las funcionalidades a probar son: <br/>
 1. Ejecutar los flujos principales funcionalidades de la aplicación correspondientes al Sprint.
 2. Detectar defectos/bugs introducidos durante la implementación de las funcionalidades.
 3. Garantizar el uso de buenas prácticas y estándares para el desarrollo de código.
+4. Garantizar que la aplición puedan ser usado por cualquier persona, independientemente de si tienen una discapacidad o no.
 
 ### Duración
 La estrategia de pruebas se implementará de manera continua para cada uno de los Sprints establecidos (3 Sprints, duración de 2 semanas por Sprint). Las fechas definidas para cada iteración/Sprint se encuentran registradas en los [_Milestones_ del repositorio](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/milestones).
@@ -62,6 +70,8 @@ Las técnicas de pruebas a emplear son:
 | Unidad | Funcionales, Caja Blanca (Positivas y Negativas) | Pruebas Unitarias | #1, #2 |
 | Sistema | Funcionales, Caja Negra  (Positivas y Negativas) | E2E Automatizadas | #1, #2 |
 | Sistema | Funcionales, Caja Negra  (Positivas y Negativas) | Pruebas Manuales | #1, #2 |
+| Sistema | Funcionales, Caja Negra  | Pruebas de reconocimiento | #1, #2 |
+| Sistema | Funcionales, Caja Negra  | Pruebas de accesibilidad| #4 |
 
 ### Ambiente de pruebas
 __Dispositivo:__ Pixel 6 en Android Studio <br/>
