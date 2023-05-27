@@ -38,8 +38,10 @@ Los campos de texto no son lo suficientemente altos; se recomienda una altura m�
 
 ### Solución
 Se agrega la altura mínima para los elementos y se implementa _ScrollView_ para desplazarse hacia el final del formulario en dispositivos pequeños.
-<img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/2f742158-1fa6-4903-85c3-e7879abfcfe8" alt="app-screen" height="500" />
-<img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/536581d9-3cf8-4ead-9580-b5abb1f3b872" alt="app-screen" height="500" />
+
+<img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/2f742158-1fa6-4903-85c3-e7879abfcfe8" alt="app-screen" max-height="500" />
+
+<img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/536581d9-3cf8-4ead-9580-b5abb1f3b872" alt="app-screen" max-height="500" />
 
 ### Error 2: Contraste
 Contraste demasiado bajo entre varios elementos de texto del formulario y sus fondos.
