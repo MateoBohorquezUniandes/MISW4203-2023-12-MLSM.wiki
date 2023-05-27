@@ -1,4 +1,4 @@
-## HU02 Consultar la Información Detallada de un Álbum
+## HU02: Consultar la Información Detallada de un Álbum
 ### Error 1
 `Elemento táctil co.edu.uniandes.misw4203.group18.backvynils:id/addTrackButton`
 `Este elemento tiene una altura de 32dp. ¿Por qué no la aumentas a 48dp o a un valor superior?`
@@ -9,9 +9,9 @@ Se modificó el atributo padding del botón para cumplir con el estandar
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111300300/7f032231-9018-4c14-99b3-2d8d3dbe3c0f)
 
 
-## HU03 Listar Artistas
+## HU03: Listar Artistas
 
-### Error 1:
+### Error 1: Texto hablado
 `co.edu.uniandes.misw4203.group18.backvynils:id/textView2
 El texto hablado de este elemento en el que no se puede hacer clic: "Artists" es idéntico al de otros 1 elementos.`
 
@@ -22,13 +22,30 @@ Se añade un nuevo string para que sean diferentes el titulo de la lista a la op
 
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111300300/94d67402-bed5-4e23-b089-ccc7268f3eba)
 
-## HU04 Consultar la información detallada de un artista
-### Error 1:
+## HU04: Consultar la información detallada de un artista
+### Error 1: Descripción del contenido
 `Fragment_artists_detail.xml : Missing contentDescription attribute on image`
 ###  Solución
-Se añade el atributo contenDesctiption
+Se añade el atributo contentDescription
 
 ![Imagen1](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111300300/9e55cc6a-7ff0-4358-8c06-fe77f5ab8b9b)
+
+## HU07: Crear un álbum
+
+### Error 1: 
+Los campos de texto no son lo suficientemente altos; se recomienda una altura mínima de 48dp.
+![screen4](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/9364f482-f67b-4782-8442-143a65cea9be)
+### Solución
+Se agrega la altura mínima para los elementos y se implementa _ScrollView_ para desplazarse hacia el final del formulario en dispositivos pequeños.
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/2f742158-1fa6-4903-85c3-e7879abfcfe8)
+![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/536581d9-3cf8-4ead-9580-b5abb1f3b872)
+
+### Error 2: Contraste
+Contraste demasiado bajo entre varios elementos de texto del formulario y sus fondos.
+![screen4](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/9364f482-f67b-4782-8442-143a65cea9be)
+### Solución
+Se seleccionan otros colores para aumentar el contraste.
+
 
 
 
