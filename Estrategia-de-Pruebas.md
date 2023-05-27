@@ -31,7 +31,7 @@ las funcionalidades a probar son: <br/>
 1. Ejecutar los flujos principales funcionalidades de la aplicación correspondientes al Sprint.
 2. Detectar defectos/bugs introducidos durante la implementación de las funcionalidades.
 3. Garantizar el uso de buenas prácticas y estándares para el desarrollo de código.
-4. Garantizar que la aplición puedan ser usado por cualquier persona, independientemente de si tienen una discapacidad o no.
+4. Garantizar que la aplicación puedan ser usada por cualquier persona, independientemente de si tienen una discapacidad o no.
 
 ### Duración
 La estrategia de pruebas se implementará de manera continua para cada uno de los Sprints establecidos (3 Sprints, duración de 2 semanas por Sprint). Las fechas definidas para cada iteración/Sprint se encuentran registradas en los [_Milestones_ del repositorio](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/milestones).
