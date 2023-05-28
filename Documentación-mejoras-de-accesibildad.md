@@ -32,7 +32,7 @@ Se añade el atributo contentDescription
 
 ## HU07: Crear un álbum
 
-### Error 1: 
+### Error 1: Área de clic muy pequeña
 Los campos de texto no son lo suficientemente altos; se recomienda una altura mínima de 48dp.
 <img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/9364f482-f67b-4782-8442-143a65cea9be" alt="app-screen" width="300" height="auto" />
 
@@ -57,6 +57,21 @@ Se seleccionan otros colores para aumentar el contraste.
 <img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/e1245fad-60a5-4fae-b4ec-a1bc4ba46cb5" alt="app-screen" width="300" height="auto" />
 
 **Nota:** en este caso se presenta una situación de contienda con el uso de memoria ya que el fondo de elementos _TextInputEditText_ se debe pintar dos veces para mejorar el contraste.
+
+
+## HU08: Asociar tracks con un álbum
+
+### Error 1: Contraste
+
+El contraste es demasiado bajo entre los elementos de texto del formulario y sus fondos.
+
+<img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/499eae7b-3c0c-4312-8f0d-bf8ac8d9c832" alt="app-screen" width="300" height="auto" />
+
+### Solución
+Se seleccionan otros colores para aumentar el contraste.
+
+
+**Nota:** al igual que en HU07, en este caso se presenta una situación de contienda con el uso de memoria ya que el fondo de elementos _TextInputEditText_ se debe pintar dos veces para mejorar el contraste.
 
 
 
