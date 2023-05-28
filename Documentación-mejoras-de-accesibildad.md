@@ -70,6 +70,7 @@ El contraste es demasiado bajo entre los elementos de texto del formulario y sus
 ### Solución
 Se seleccionan otros colores para aumentar el contraste.
 
+<img src="https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/54eb3106-7288-4a50-b22f-c367abbc321e" alt="app-screen" width="300" height="auto" />
 
 **Nota:** al igual que en HU07, en este caso se presenta una situación de contienda con el uso de memoria ya que el fondo de elementos _TextInputEditText_ se debe pintar dos veces para mejorar el contraste.
 
