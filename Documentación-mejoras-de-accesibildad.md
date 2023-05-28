@@ -15,11 +15,30 @@ Anteriormente se utilizaba el mismo recurso (`@strings/title_albums_list_fragmen
 ## Error 1
 `Elemento táctil co.edu.uniandes.misw4203.group18.backvynils:id/addTrackButton`
 `Este elemento tiene una altura de 32dp. ¿Por qué no la aumentas a 48dp o a un valor superior?`
-
 ### Solución
 Se modificó el atributo padding del botón para cumplir con el estandar
 
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111300300/7f032231-9018-4c14-99b3-2d8d3dbe3c0f)
+
+## Error 2
+* `Contraste del texto co.edu.uniandes.misw4203.group18.backvynils:id/albumListTitle. La relación de contraste del texto del elemento es 2,08.`
+* `Contraste del texto co.edu.uniandes.misw4203.group18.backvynils:id/createAlbumButton. La relación de contraste del texto del elemento es 1,57.`
+* `Contraste del texto co.edu.uniandes.misw4203.group18.backvynils:id/albumName. La relación de contraste del texto del elemento es 4,04.` 
+* `Contras te del texto co.edu.uniandes.misw4203.group18.backvynils:id/albumGenre. La relación de contraste del texto del elemento es 3,34.` 
+* `Contraste del texto co.edu.uniandes.misw4203.group18.backvynils:id/albumName. La relación de contraste del texto del elemento es 1,88.`
+
+`Te recomendamos que uses colores que aumenten la relación de contraste más de 4,50 para textos de pequeño tamaño o a 3,00 para textos de gran tamaño.`
+
+### Solución
+
+Para solucionar los problemas de contraste, se definieron nuevos valores dentro del archivo `res/values/colors.xml`. A partir de esto, se seleccionaron colores con mayor contraste para cada uno de los elementos mencionados anteriormente, y se modificaron los layouts para hacer uso de dichos valores
+
+![Screen Shot 2023-05-28 at 12 59 57 AM](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/25346635/73a7dfbd-7b96-467c-a2c2-adf98e6d118a)
+
+
+
+
+
 
 
 
