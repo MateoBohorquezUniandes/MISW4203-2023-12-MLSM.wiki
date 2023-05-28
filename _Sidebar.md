@@ -22,6 +22,6 @@
   * [Reporte de Perfilamiento](Reporte-de-Perfilamiento)
 * Sprint 3
   * [Reuniones de Equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Reuniones-de-Equipo)
-  * [Mejoras de accesibilidad](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Documentaci%C3%B3n-mejoras-de-accesibildad)
-  * [Pruebas exploratorias](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Pruebas-Exploratorias)
+  * [Mejoras de Accesibilidad](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Documentaci%C3%B3n-mejoras-de-accesibildad)
+  * [Pruebas de reconocimiento](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/wiki/Pruebas-de-Reconocimiento)
 
