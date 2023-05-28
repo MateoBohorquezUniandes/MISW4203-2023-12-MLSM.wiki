@@ -8,6 +8,13 @@ Anteriormente se utilizaba el mismo recurso (`@strings/title_albums_list_fragmen
 
 ![Screen Shot 2023-05-28 at 12 54 13 AM](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/25346635/19e0c53d-8fad-4177-8d1a-a1640fea1dcc)
 
+## Error 2
+`Elemento táctil co.edu.uniandes.misw4203.group18.backvynils:id/albumListProgressBar. Este elemento tiene una altura de 16dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
+
+### Solución
+Por una parte, se modificó el valor del `ProgressBar` para tener un tamaño mayor al indicado. Adicionalmente, se utilizó la propiedad `Android:layout_gravity` para posicionar el elemento dentro de la lista
+
+![Screen Shot 2023-05-28 at 1 03 59 AM](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/25346635/3fa36663-996a-4138-9e15-2bb6ccd58c36)
 
 
 # HU02: Consultar la Información Detallada de un Álbum
