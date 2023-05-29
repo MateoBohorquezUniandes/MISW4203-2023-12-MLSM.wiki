@@ -73,7 +73,16 @@ Se añade el atributo contentDescription
 
 ![Imagen1](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111300300/9e55cc6a-7ff0-4358-8c06-fe77f5ab8b9b)
 
+# HU05: Listar colleccionistas
 
+## Error 1: Texto hablado
+`co.edu.uniandes.misw4203.group18.backvynils:id/textView2
+El texto hablado de este elemento en el que no se puede hacer clic: "Collectors" es idéntico al de otros 1 elementos.`
+
+### Solución 
+Se añade un nuevo string para que sean diferentes el titulo de la lista a la opción en el menú
+
+![WhatsApp Image 2023-05-27 at 8 40 11 PM](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/4743503a-52a9-40ad-8b9b-3d90defc8def)
 
 # HU07: Crear un álbum
 
