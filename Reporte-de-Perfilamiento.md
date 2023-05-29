@@ -1,4 +1,6 @@
 # Reporte del perfilamiento de la aplicación
+Este perfilamiento de la aplicación se realizó en tres dispositivos físicos distintos para poder determinar cómo la aplicación consume recursos de memoria y CPU. En base a este análisis, se podrán identificar componentes que puedan necesitar micro-optimizaciones para mejorar su consumo de recursos.
+
 
 ## Dispositivo 1
 
