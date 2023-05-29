@@ -71,7 +71,7 @@ Las técnicas de pruebas a emplear son:
 | Sistema | Funcionales, Caja Negra  (Positivas y Negativas) | E2E Automatizadas | #1, #2 |
 | Sistema | Funcionales, Caja Negra  (Positivas y Negativas) | Pruebas Manuales | #1, #2 |
 | Sistema | Funcionales, Caja Negra  | Pruebas de reconocimiento | #1, #2 |
-| Sistema | Funcionales, Caja Negra  | Análisis estático del código (app `Accesibility Scanner`) | #4 |
+| Sistema | Funcionales, Caja Blanca  | Análisis estático del código (app `Accesibility Scanner`) | #4 |
 
 ### Ambiente de pruebas
 __Dispositivo:__ Pixel 6 en Android Studio <br/>
