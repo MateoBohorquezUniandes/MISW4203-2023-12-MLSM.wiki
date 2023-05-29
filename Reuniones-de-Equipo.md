@@ -297,6 +297,7 @@ Domingo, 28 de mayo, 2023
 <br>
 Slack Huddle & Miro
 ### Imagen de la retrospectiva
+![Retrospectiva de equipo](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/97cc2db4-129d-41ec-919e-dcb9d8de2b53)
 
 ### Imagen del _Burndown Chart_
 ![Burndown Chart Ite3](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/65fff302-a821-471f-9131-998314fc2a33)
@@ -309,27 +310,4 @@ Slack Huddle & Miro
 ### Conclusión de la reunión
 Luego de la reunión, resolveremos en grupo los conflictos entre develop y main en grupo.
 
-## Reunión W8
-### Fecha, hora, y lugar de la reunión 
-Lunes, 22 de mayo, 2023
-<br>
-9:00 pm – 10:45 pm hora Colombia / 7:00 pm – 8:45 pm hora del Pacífico
-<br>
-Slack Huddle
-### Asistentes
-* Iván Mateo Bohórquez Pérez 
-* Melissa Isabel Castro Sarmiento 
-* Santiago Cortés Fernández 
-* Lara Simonetti
-### Objetivo de la reunión
-Realizar planes de avance para la última entrega.
-### Agenda
-* Arribo.
-* Planeación de las reuniones de la semana.
-  * **Decisión:** El domingo se hará la última retrospectiva.
-* Planeación de los milestones de la semana.
-* Revisión del reporte de issues de accesibilidad y discusión de cambios a implementar.
-* Cierre.
-### Conclusión de la reunión
-Cada miembro se va a descansar
 
