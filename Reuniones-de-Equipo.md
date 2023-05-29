@@ -253,6 +253,10 @@ Jueves, 18 de mayo, 2023
 Slack Huddle & Miro
 ### Imagen de la retrospectiva
 ![image](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/103398826/a57a814c-95ee-4c2f-af45-5d151f03ac3c)
+
+### Imagen del _Burndown Chart_
+![Burndown Chart Ite2](https://github.com/MateoBohorquezUniandes/MISW4203-2023-12-MLSM/assets/111428291/f6646d13-372b-467e-948c-3dbbcdc7a761)
+
 ### Agenda
 * Conversación sobre la coevaluación.
 * Se realiza la retrospectiva en Miro individualmente.
