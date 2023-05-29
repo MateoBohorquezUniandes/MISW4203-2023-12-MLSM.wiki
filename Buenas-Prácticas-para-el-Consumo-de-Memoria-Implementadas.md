@@ -1,0 +1,3 @@
+# Buenas Prácticas para el Consumo de Memoria
+se usa caché para reducir el uso de solicitudes al back
+Los listados usan room... cuando hacemos for, no creamos variables en ciclos...
