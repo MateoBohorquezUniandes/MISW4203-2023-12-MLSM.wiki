@@ -61,6 +61,8 @@ Las técnicas de pruebas a emplear son:
 * __Pruebas de caja blanca:__ estas pruebas validarán la estructura interna, el diseño, y los estados internos de la aplicación. Se llevarán a cabo mediante pruebas unitarias que se ejecutarán con varias versiones del sistema Android para validar la portabilidad de la aplicación.
 * __Pruebas de caja negra:__ estas pruebas evaluarán los outputs del sistema. Se llevarán a cabo mediante herramientas para realizar pruebas automatizadas sobre la interfaz con Espresso.
 
+#### Perfilamiento de la aplicación
+Luego de aplicar micro-optimizaciones, se realizará un perfilamiento de la aplicación en tres dispositivos físicos distintos para poder determinar cómo la aplicación consume recursos de memoria y CPU. En base a este análisis, se podrán identificar componentes que puedan necesitar micro-optimizaciones para mejorar su consumo de recursos.
 
 ### Tabla TNT
 
