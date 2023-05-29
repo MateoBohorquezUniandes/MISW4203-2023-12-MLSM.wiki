@@ -1,13 +1,5 @@
 # Reporte del perfilamiento de la aplicación
 
-## Historias a perfilar
-
-* HU01: Consultar catálogo de álbumes
-* HU03: Consultar el listado de artistas
-* HU05: Consultar listado de coleccionistas
-* HU07: Crear un álbum	
-* HU08: Asociar tracks con un álbum
-
 ## Dispositivo 1
 
 ## Contexto de perfilamiento
